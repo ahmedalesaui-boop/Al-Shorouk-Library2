@@ -2,199 +2,223 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مكتبة الكتب</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070c17">
+<title>مـكـتـبـة الـشـروق</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
-:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--gold:#e5b95c;--text:#f5f7fb;--muted:#aab6c8}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#1b3150 0,transparent 32%),var(--bg);color:var(--text);font-family:'Cairo',sans-serif;min-height:100vh}
-header{padding:14px 5%;border-bottom:1px solid #ffffff14;display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;align-items:center;gap:8px}
-.school{font-weight:800;font-size:clamp(13px,3.4vw,19px);color:var(--gold);line-height:1.4;text-align:right}
-.center{text-align:center}.center small{display:block;margin:2px auto 0;font-size:clamp(10px,2.6vw,13px);max-width:42vw}
-.center .brand{font-size:clamp(17px,4.6vw,24px)}
-header>*{min-width:0}
-.logo{justify-self:end;width:clamp(48px,12vw,72px);height:clamp(48px,12vw,72px);border-radius:50%;box-shadow:0 4px 16px #0006}
-.brand{font-size:21px;font-weight:800}.brand span{color:var(--gold)}
-header small{color:var(--muted)}
-main{max-width:1150px;margin:auto;padding:42px 22px 70px}
-.hero{text-align:center;margin:10px auto 35px}.hero .eyebrow{color:var(--gold);font-weight:700}
-h1{font-size:clamp(27px,5vw,43px);margin:8px 0}.hero p{color:var(--muted);margin:0}
-.search{max-width:560px;margin:25px auto 38px;position:relative}
-.search input{width:100%;padding:15px 18px;border-radius:14px;border:1px solid #ffffff20;background:#121d30;color:white;font:inherit;outline:none}
-.search input:focus{border-color:var(--gold)}
-.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grade{background:linear-gradient(155deg,#192943,#101a2b);border:1px solid #ffffff16;border-radius:20px;padding:22px;box-shadow:0 12px 35px #0003;transition:.2s}
-.grade:hover{transform:translateY(-4px);border-color:#e5b95c80}
-.grade-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
-.grade h2{font-size:21px;margin:0}.num{background:#e5b95c1c;color:var(--gold);padding:7px 12px;border-radius:10px;font-weight:800}
-.subjects{display:grid;gap:10px}
-.subject{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#ffffff08;border:1px solid #ffffff0d;padding:11px 12px;border-radius:12px}
-.subject span{font-weight:600}.subject a{font-size:12px;text-decoration:none;color:var(--gold);white-space:nowrap}
-.subject a:hover{text-decoration:underline}
-.note{margin:30px 0 0;text-align:center;color:var(--muted);font-size:13px}
-footer{text-align:center;border-top:1px solid #ffffff12;padding:20px;color:#8492a8;font-size:12px}
-.empty{display:none;text-align:center;color:var(--muted);padding:25px}
-@media(max-width:850px){.grades{grid-template-columns:1fr}.grade{padding:19px}main{padding-top:28px}}
-
-.reader{position:fixed;inset:0;z-index:50;background:#070d18;display:none;flex-direction:column}
+:root{--bg:#060b16;--glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);--stroke:rgba(255,255,255,.1);--text:#eef2fa;--muted:#93a1ba;--gold:#e9b949;--gold2:#f7dc8a;--r:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;background:#070c17}
+body{margin:0;min-height:100vh;color:var(--text);font-family:'Cairo','Noto Sans Arabic','Segoe UI',Tahoma,system-ui,sans-serif;background:radial-gradient(900px 480px at 85% -8%,rgba(233,185,73,.14),transparent 60%),radial-gradient(800px 520px at -5% 4%,rgba(70,120,230,.2),transparent 58%),linear-gradient(180deg,#070d1a,#0a1425 60%,#070c17)}
+.top{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 5% 10px;background:rgba(7,12,24,.74);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--stroke)}
+.school{font-weight:800;font-size:clamp(12px,3.3vw,17px);line-height:1.35;color:var(--gold)}
+.brand{font-weight:800;font-size:clamp(18px,5vw,26px);text-align:center;white-space:nowrap}
+.brand span{color:var(--gold)}
+.logo{justify-self:end;width:clamp(44px,11vw,58px);height:clamp(44px,11vw,58px);border-radius:50%;box-shadow:0 0 0 2px rgba(233,185,73,.35),0 6px 18px #0008}
+.hero{text-align:center;padding:30px 5% 6px;max-width:760px;margin:0 auto}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:99px;background:rgba(233,185,73,.12);border:1px solid rgba(233,185,73,.3);color:var(--gold2);font-weight:700;font-size:13px}
+h1{margin:14px 0 8px;font-size:clamp(28px,8vw,46px);line-height:1.3;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin:0 auto;max-width:470px;font-size:15px;line-height:1.9}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 18px}
+.stat{padding:12px 6px;border-radius:var(--r);background:var(--glass);border:1px solid var(--stroke)}
+.stat b{display:block;font-size:clamp(20px,6vw,28px);color:var(--gold);line-height:1.3}
+.stat span{font-size:12.5px;color:var(--muted)}
+.search{position:relative}
+.search input{width:100%;padding:15px 48px 15px 46px;border-radius:16px;border:1px solid var(--stroke);background:var(--glass2);color:var(--text);font:inherit;font-size:16px;outline:none;transition:.2s}
+.search input::placeholder{color:#7d8ba4}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(233,185,73,.15)}
+.search svg{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--muted);pointer-events:none}
+.search button{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:50%;background:#ffffff1a;color:var(--text);font-size:15px;cursor:pointer;display:none}
+.search.has button{display:block}
+.cont{max-width:760px;margin:18px auto 0;padding:0 5%}
+.cont a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:20px;text-decoration:none;color:inherit;background:linear-gradient(135deg,rgba(233,185,73,.2),rgba(233,185,73,.06));border:1px solid rgba(233,185,73,.4)}
+.cont .ic{flex:none;width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:24px;background:rgba(233,185,73,.2)}
+.cont .tx{flex:1;min-width:0}
+.cont small{color:var(--gold2);font-weight:700;font-size:12px}
+.cont b{display:block;font-size:15px;line-height:1.5}
+.cont .go{flex:none;font-size:22px;color:var(--gold)}
+.bar{height:5px;border-radius:9px;background:#ffffff1f;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:9px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:22px 5% 4px;max-width:1100px;margin:0 auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:9px 18px;border-radius:99px;border:1px solid var(--stroke);background:var(--glass);color:var(--muted);font:inherit;font-weight:700;font-size:14px;cursor:pointer;transition:.2s}
+.chip.on{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1405;border-color:transparent}
+.grades{display:grid;gap:14px;padding:14px 5% 26px;max-width:1100px;margin:0 auto;align-items:start;grid-template-columns:1fr}
+@media(min-width:760px){.grades{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.grades{grid-template-columns:repeat(3,1fr)}}
+.grade{--ac:#e9b949;--acbg:rgba(233,185,73,.16);--acbd:rgba(233,185,73,.4);border-radius:22px;background:var(--glass);border:1px solid var(--stroke);overflow:hidden;animation:up .5s both;animation-delay:calc(var(--i)*55ms)}
+.grade[data-stage=mid]{--ac:#4fd1b0;--acbg:rgba(79,209,176,.16);--acbd:rgba(79,209,176,.4)}
+.grade[data-stage=sci]{--ac:#6ea8ff;--acbg:rgba(110,168,255,.16);--acbd:rgba(110,168,255,.4)}
+.grade[data-stage=lit]{--ac:#ff9d6c;--acbg:rgba(255,157,108,.16);--acbd:rgba(255,157,108,.4)}
+.g-head{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;padding:16px;cursor:pointer}
+.g-head:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+.g-num{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:18px;color:var(--ac);background:var(--acbg);border:1px solid var(--acbd)}
+.g-title{flex:1;min-width:0}
+.g-title b{display:block;font-size:18px;font-weight:800}
+.g-title small{color:var(--muted);font-size:13px}
+.chev{flex:none;width:22px;height:22px;color:var(--muted);transition:transform .3s}
+.grade.open .chev{transform:rotate(180deg);color:var(--ac)}
+.g-body{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .35s ease,visibility 0s .35s}
+.grade.open .g-body{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
+.g-in{overflow:hidden;min-height:0}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px 14px}
+.tile{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--stroke);text-decoration:none;color:var(--text);min-height:100px;transition:transform .15s,border-color .2s,background .2s}
+.tile:hover{border-color:var(--ac);background:rgba(255,255,255,.08)}
+.tile:active{transform:scale(.97)}
+.tile i{font-style:normal;flex:none;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-size:19px;background:var(--acbg)}
+.tile span{font-weight:700;font-size:13.5px;line-height:1.55}
+.tile .pgx{margin-top:auto}
+.tile .pgx small{display:block;font-size:11.5px;color:var(--ac);font-weight:700}
+.tile .bar{margin-top:5px;height:4px}
+.tile .bar i{background:var(--ac)}
+.empty{display:none;text-align:center;color:var(--muted);padding:34px 5%}
+.note{text-align:center;color:var(--muted);font-size:13px;margin:0;padding:0 5% 22px}
+footer{text-align:center;padding:20px 5% calc(24px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:13px;border-top:1px solid var(--stroke)}
+footer b{color:var(--gold);font-weight:700}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.reader{position:fixed;inset:0;z-index:50;background:#04070d;display:none;flex-direction:column}
 .reader.open{display:flex}
-.rbar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#0f1a2c;border-bottom:1px solid #ffffff14;flex-wrap:wrap}
-.rbar .title{font-weight:700;flex:1;min-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rbtn{background:#ffffff10;border:1px solid #ffffff1c;color:var(--text);border-radius:10px;padding:7px 13px;font:inherit;font-size:14px;cursor:pointer}
-.rbtn:hover{border-color:var(--gold);color:var(--gold)}
-.rbtn:disabled{opacity:.35;cursor:default}
-.rbar input{width:62px;text-align:center;background:#121d30;border:1px solid #ffffff22;border-radius:8px;color:white;padding:6px;font:inherit}
-.rbar .of{color:var(--muted);font-size:14px}
-.stage{flex:1;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:14px;touch-action:pan-x pan-y pinch-zoom}
-.stage img{display:block;background:#fff;box-shadow:0 8px 30px #0008;border-radius:4px;max-width:none}
-.stage.fit img{max-width:100%;max-height:calc(100vh - 90px);width:auto;height:auto}
+.rtop,.rbottom{display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(10,18,34,.94);flex:none}
+.rtop{padding-top:calc(10px + env(safe-area-inset-top,0px));border-bottom:1px solid var(--stroke)}
+.rbottom{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--stroke);justify-content:space-between}
+.rtitle{flex:1;min-width:0;font-weight:800;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ibtn,.nav{border:1px solid var(--stroke);background:var(--glass2);color:var(--text);border-radius:14px;font:inherit;font-weight:700;cursor:pointer}
+.ibtn{padding:9px 14px;font-size:14px}
+.ibtn:hover,.nav:hover{border-color:var(--gold);color:var(--gold2)}
+.nav{padding:12px 16px;font-size:15px;min-width:108px}
+.nav:disabled{opacity:.3;pointer-events:none}
+.pgbox{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+.pgbox input{width:66px;text-align:center;padding:9px 6px;border-radius:12px;border:1px solid var(--stroke);background:var(--glass2);color:#fff;font:inherit;font-size:16px;-moz-appearance:textfield}
+.pgbox input::-webkit-outer-spin-button,.pgbox input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.stage{flex:1;min-height:0;overflow:hidden;position:relative;display:flex;justify-content:center;align-items:center;touch-action:none;-webkit-user-select:none;user-select:none}
+.stage img{display:block;background:#fff;box-shadow:0 8px 30px #0008;border-radius:4px;max-width:100%;max-height:100%;width:auto;height:auto;transform-origin:0 0;will-change:transform;-webkit-user-drag:none;pointer-events:none}
 .loading{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:var(--muted);pointer-events:none}
-.subject a{cursor:pointer}
 </style>
 </head>
 <body>
-<header><div class="school">ثانوية الشروق<br>للبنات</div><div class="center"><div class="brand">مكــتبة <span>الكتب</span></div><small>كتب ومناهج المرحلتين المتوسطة والإعدادية</small></div><img class="logo" src="logo.png" alt="شعار ثانوية الشروق للبنات"></header>
+<header class="top"><div class="school">ثانوية الشروق<br>للبنات</div><div class="brand">مـكـتـبـة <span>الـشـروق</span></div><img class="logo" src="logo.png" alt="شعار ثانوية الشروق للبنات"></header>
 <main>
 <section class="hero">
-<div class="eyebrow">منصتك الدراسية</div>
-<h1>كل كتبك بمكان واحد</h1>
-<p>اختر صفك للوصول إلى المواد الدراسية والكتب.</p>
+<span class="pill">✨ منصتك الدراسية</span>
+<h1>كل كتبك <em>بمكان واحد</em></h1>
+<p class="sub">اختر صفك وابدأ القراءة مباشرة. اسحب لتقلّب الصفحات، واقرص بإصبعين لتكبّر.</p>
+<div class="stats"><div class="stat"><b id="stBooks">0</b><span>كتاباً</span></div><div class="stat"><b id="stGrades">0</b><span>صفوف</span></div><div class="stat"><b id="stPages">0</b><span>صفحة</span></div></div>
+<div class="search" id="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="search" type="search" placeholder="ابحث عن مادة أو صف..." autocomplete="off"><button id="sclear" type="button" aria-label="مسح">✕</button></div>
 </section>
-<div class="search"><input id="search" type="search" placeholder="ابحث عن مادة أو صف..." aria-label="ابحث عن مادة أو صف"></div>
+<section class="cont" id="cont" hidden><a href="#" id="contA" data-book=""><span class="ic" id="contI">📘</span><span class="tx"><small>تابع القراءة</small><b id="contT"></b><div class="bar"><i id="contB"></i></div></span><span class="go">←</span></a></section>
+<nav class="chips" id="chips"><button class="chip on" data-st="all">الكل</button><button class="chip" data-st="mid">المتوسطة</button><button class="chip" data-st="sci">العلمي</button><button class="chip" data-st="lit">الأدبي</button></nav>
 <section class="grades" id="grades">
-<article class="grade">
-<div class="grade-head"><h2>الأول المتوسط</h2><div class="num">01</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=m1_islamic" data-book="m1_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>التربية الأخلاقية</span><a href="#book=m1_ethics" data-book="m1_ethics">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=m1_arabic1" data-book="m1_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=m1_arabic2" data-book="m1_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=m1_english" data-book="m1_english">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الفرنسية</span><a href="#book=m1_french" data-book="m1_french">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=m1_math" data-book="m1_math">فتح الكتاب</a></div>
-<div class="subject"><span>الفيزياء</span><a href="#book=m1_physics" data-book="m1_physics">فتح الكتاب</a></div>
-<div class="subject"><span>الكيمياء</span><a href="#book=m1_chemistry" data-book="m1_chemistry">فتح الكتاب</a></div>
-<div class="subject"><span>علم الأحياء</span><a href="#book=m1_biology" data-book="m1_biology">فتح الكتاب</a></div>
-<div class="subject"><span>الاجتماعيات</span><a href="#book=m1_social" data-book="m1_social">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>الثاني المتوسط</h2><div class="num">02</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=m2_islamic" data-book="m2_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>التربية الأخلاقية</span><a href="#book=m2_ethics" data-book="m2_ethics">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=m2_arabic1" data-book="m2_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=m2_arabic2" data-book="m2_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=m2_english" data-book="m2_english">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الفرنسية</span><a href="#book=m2_french" data-book="m2_french">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=m2_math" data-book="m2_math">فتح الكتاب</a></div>
-<div class="subject"><span>الفيزياء</span><a href="#book=m2_physics" data-book="m2_physics">فتح الكتاب</a></div>
-<div class="subject"><span>الكيمياء</span><a href="#book=m2_chemistry" data-book="m2_chemistry">فتح الكتاب</a></div>
-<div class="subject"><span>علم الأحياء</span><a href="#book=m2_biology" data-book="m2_biology">فتح الكتاب</a></div>
-<div class="subject"><span>الحاسوب</span><a href="#book=m2_computer" data-book="m2_computer">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>الثالث المتوسط</h2><div class="num">03</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=m3_islamic" data-book="m3_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=m3_arabic1" data-book="m3_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=m3_arabic2" data-book="m3_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=m3_english" data-book="m3_english">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=m3_math" data-book="m3_math">فتح الكتاب</a></div>
-<div class="subject"><span>الفيزياء</span><a href="#book=m3_physics" data-book="m3_physics">فتح الكتاب</a></div>
-<div class="subject"><span>الكيمياء</span><a href="#book=m3_chemistry" data-book="m3_chemistry">فتح الكتاب</a></div>
-<div class="subject"><span>علم الأحياء</span><a href="#book=m3_biology" data-book="m3_biology">فتح الكتاب</a></div>
-<div class="subject"><span>الاجتماعيات</span><a href="#book=m3_social" data-book="m3_social">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>الرابع العلمي</h2><div class="num">04</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=islamic" data-book="islamic">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=arabic1" data-book="arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=arabic2" data-book="arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=english" data-book="english">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=math" data-book="math">فتح الكتاب</a></div>
-<div class="subject"><span>الفيزياء</span><a href="#book=physics" data-book="physics">فتح الكتاب</a></div>
-<div class="subject"><span>الكيمياء</span><a href="#book=chemistry" data-book="chemistry">فتح الكتاب</a></div>
-<div class="subject"><span>علم الأحياء</span><a href="#book=biology" data-book="biology">فتح الكتاب</a></div>
-<div class="subject"><span>الحاسوب</span><a href="#book=computer" data-book="computer">فتح الكتاب</a></div>
-<div class="subject"><span>جرائم حزب البعث</span><a href="#book=baath" data-book="baath">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>الخامس العلمي</h2><div class="num">05</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=g5_islamic" data-book="g5_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=g5_arabic1" data-book="g5_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=g5_arabic2" data-book="g5_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=g5_english" data-book="g5_english">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=g5_math" data-book="g5_math">فتح الكتاب</a></div>
-<div class="subject"><span>الفيزياء</span><a href="#book=g5_physics" data-book="g5_physics">فتح الكتاب</a></div>
-<div class="subject"><span>الكيمياء</span><a href="#book=g5_chemistry" data-book="g5_chemistry">فتح الكتاب</a></div>
-<div class="subject"><span>علم الأحياء</span><a href="#book=g5_biology" data-book="g5_biology">فتح الكتاب</a></div>
-<div class="subject"><span>الحاسوب</span><a href="#book=g5_computer" data-book="g5_computer">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>السادس العلمي</h2><div class="num">06</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=g6_islamic" data-book="g6_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=g6_arabic1" data-book="g6_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=g6_arabic2" data-book="g6_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=g6_english" data-book="g6_english">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=g6_math" data-book="g6_math">فتح الكتاب</a></div>
-<div class="subject"><span>الفيزياء</span><a href="#book=g6_physics" data-book="g6_physics">فتح الكتاب</a></div>
-<div class="subject"><span>الكيمياء</span><a href="#book=g6_chemistry" data-book="g6_chemistry">فتح الكتاب</a></div>
-<div class="subject"><span>علم الأحياء</span><a href="#book=g6_biology" data-book="g6_biology">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>الرابع الأدبي</h2><div class="num">04</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=l4_islamic" data-book="l4_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=l4_arabic1" data-book="l4_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=l4_arabic2" data-book="l4_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=l4_english" data-book="l4_english">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=l4_math" data-book="l4_math">فتح الكتاب</a></div>
-<div class="subject"><span>التاريخ</span><a href="#book=l4_history" data-book="l4_history">فتح الكتاب</a></div>
-<div class="subject"><span>أسس الجغرافية</span><a href="#book=l4_geography" data-book="l4_geography">فتح الكتاب</a></div>
-<div class="subject"><span>علم الاجتماع</span><a href="#book=l4_sociology" data-book="l4_sociology">فتح الكتاب</a></div>
-<div class="subject"><span>الحاسوب</span><a href="#book=l4_computer" data-book="l4_computer">فتح الكتاب</a></div>
-<div class="subject"><span>جرائم حزب البعث</span><a href="#book=l4_baath" data-book="l4_baath">فتح الكتاب</a></div>
-</div></article>
-<article class="grade">
-<div class="grade-head"><h2>الخامس الأدبي</h2><div class="num">05</div></div>
-<div class="subjects">
-<div class="subject"><span>التربية الإسلامية</span><a href="#book=l5_islamic" data-book="l5_islamic">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الأول</span><a href="#book=l5_arabic1" data-book="l5_arabic1">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة العربية - الجزء الثاني</span><a href="#book=l5_arabic2" data-book="l5_arabic2">فتح الكتاب</a></div>
-<div class="subject"><span>اللغة الإنجليزية</span><a href="#book=l5_english" data-book="l5_english">فتح الكتاب</a></div>
-<div class="subject"><span>الرياضيات</span><a href="#book=l5_math" data-book="l5_math">فتح الكتاب</a></div>
-<div class="subject"><span>التاريخ</span><a href="#book=l5_history" data-book="l5_history">فتح الكتاب</a></div>
-<div class="subject"><span>الجغرافية</span><a href="#book=l5_geography" data-book="l5_geography">فتح الكتاب</a></div>
-<div class="subject"><span>مبادئ الاقتصاد</span><a href="#book=l5_economics" data-book="l5_economics">فتح الكتاب</a></div>
-<div class="subject"><span>الفلسفة وعلم النفس</span><a href="#book=l5_philosophy" data-book="l5_philosophy">فتح الكتاب</a></div>
-<div class="subject"><span>الحاسوب</span><a href="#book=l5_computer" data-book="l5_computer">فتح الكتاب</a></div>
-</div></article>
+<article class="grade" data-stage="mid" data-name="الأول المتوسط" style="--i:0"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">01</span><span class="g-title"><b>الأول المتوسط</b><small>11 كتاباً</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=m1_islamic" class="tile" data-book="m1_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_ethics" class="tile" data-book="m1_ethics"><i>🌱</i><span>التربية الأخلاقية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_arabic1" class="tile" data-book="m1_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_arabic2" class="tile" data-book="m1_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_english" class="tile" data-book="m1_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_french" class="tile" data-book="m1_french"><i>🗼</i><span>اللغة الفرنسية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_math" class="tile" data-book="m1_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_physics" class="tile" data-book="m1_physics"><i>⚛️</i><span>الفيزياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_chemistry" class="tile" data-book="m1_chemistry"><i>🧪</i><span>الكيمياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_biology" class="tile" data-book="m1_biology"><i>🧬</i><span>علم الأحياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m1_social" class="tile" data-book="m1_social"><i>👥</i><span>الاجتماعيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="mid" data-name="الثاني المتوسط" style="--i:1"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">02</span><span class="g-title"><b>الثاني المتوسط</b><small>11 كتاباً</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=m2_islamic" class="tile" data-book="m2_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_ethics" class="tile" data-book="m2_ethics"><i>🌱</i><span>التربية الأخلاقية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_arabic1" class="tile" data-book="m2_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_arabic2" class="tile" data-book="m2_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_english" class="tile" data-book="m2_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_french" class="tile" data-book="m2_french"><i>🗼</i><span>اللغة الفرنسية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_math" class="tile" data-book="m2_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_physics" class="tile" data-book="m2_physics"><i>⚛️</i><span>الفيزياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_chemistry" class="tile" data-book="m2_chemistry"><i>🧪</i><span>الكيمياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_biology" class="tile" data-book="m2_biology"><i>🧬</i><span>علم الأحياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m2_computer" class="tile" data-book="m2_computer"><i>💻</i><span>الحاسوب</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="mid" data-name="الثالث المتوسط" style="--i:2"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">03</span><span class="g-title"><b>الثالث المتوسط</b><small>9 كتب</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=m3_islamic" class="tile" data-book="m3_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_arabic1" class="tile" data-book="m3_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_arabic2" class="tile" data-book="m3_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_english" class="tile" data-book="m3_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_math" class="tile" data-book="m3_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_physics" class="tile" data-book="m3_physics"><i>⚛️</i><span>الفيزياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_chemistry" class="tile" data-book="m3_chemistry"><i>🧪</i><span>الكيمياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_biology" class="tile" data-book="m3_biology"><i>🧬</i><span>علم الأحياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=m3_social" class="tile" data-book="m3_social"><i>👥</i><span>الاجتماعيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="sci" data-name="الرابع العلمي" style="--i:3"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">04</span><span class="g-title"><b>الرابع العلمي</b><small>10 كتب</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=islamic" class="tile" data-book="islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=arabic1" class="tile" data-book="arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=arabic2" class="tile" data-book="arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=english" class="tile" data-book="english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=math" class="tile" data-book="math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=physics" class="tile" data-book="physics"><i>⚛️</i><span>الفيزياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=chemistry" class="tile" data-book="chemistry"><i>🧪</i><span>الكيمياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=biology" class="tile" data-book="biology"><i>🧬</i><span>علم الأحياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=computer" class="tile" data-book="computer"><i>💻</i><span>الحاسوب</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=baath" class="tile" data-book="baath"><i>📜</i><span>جرائم حزب البعث</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="sci" data-name="الخامس العلمي" style="--i:4"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">05</span><span class="g-title"><b>الخامس العلمي</b><small>9 كتب</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=g5_islamic" class="tile" data-book="g5_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_arabic1" class="tile" data-book="g5_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_arabic2" class="tile" data-book="g5_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_english" class="tile" data-book="g5_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_math" class="tile" data-book="g5_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_physics" class="tile" data-book="g5_physics"><i>⚛️</i><span>الفيزياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_chemistry" class="tile" data-book="g5_chemistry"><i>🧪</i><span>الكيمياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_biology" class="tile" data-book="g5_biology"><i>🧬</i><span>علم الأحياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g5_computer" class="tile" data-book="g5_computer"><i>💻</i><span>الحاسوب</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="sci" data-name="السادس العلمي" style="--i:5"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">06</span><span class="g-title"><b>السادس العلمي</b><small>8 كتب</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=g6_islamic" class="tile" data-book="g6_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_arabic1" class="tile" data-book="g6_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_arabic2" class="tile" data-book="g6_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_english" class="tile" data-book="g6_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_math" class="tile" data-book="g6_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_physics" class="tile" data-book="g6_physics"><i>⚛️</i><span>الفيزياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_chemistry" class="tile" data-book="g6_chemistry"><i>🧪</i><span>الكيمياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=g6_biology" class="tile" data-book="g6_biology"><i>🧬</i><span>علم الأحياء</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="lit" data-name="الرابع الأدبي" style="--i:6"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">04</span><span class="g-title"><b>الرابع الأدبي</b><small>10 كتب</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=l4_islamic" class="tile" data-book="l4_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_arabic1" class="tile" data-book="l4_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_arabic2" class="tile" data-book="l4_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_english" class="tile" data-book="l4_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_math" class="tile" data-book="l4_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_history" class="tile" data-book="l4_history"><i>🏛️</i><span>التاريخ</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_geography" class="tile" data-book="l4_geography"><i>🌍</i><span>أسس الجغرافية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_sociology" class="tile" data-book="l4_sociology"><i>👥</i><span>علم الاجتماع</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_computer" class="tile" data-book="l4_computer"><i>💻</i><span>الحاسوب</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l4_baath" class="tile" data-book="l4_baath"><i>📜</i><span>جرائم حزب البعث</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
+<article class="grade" data-stage="lit" data-name="الخامس الأدبي" style="--i:7"><button class="g-head" type="button" aria-expanded="false"><span class="g-num">05</span><span class="g-title"><b>الخامس الأدبي</b><small>10 كتب</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="g-body"><div class="g-in"><div class="tiles">
+<a href="#book=l5_islamic" class="tile" data-book="l5_islamic"><i>🕌</i><span>التربية الإسلامية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_arabic1" class="tile" data-book="l5_arabic1"><i>📖</i><span>اللغة العربية - الجزء الأول</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_arabic2" class="tile" data-book="l5_arabic2"><i>📖</i><span>اللغة العربية - الجزء الثاني</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_english" class="tile" data-book="l5_english"><i>🔠</i><span>اللغة الإنجليزية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_math" class="tile" data-book="l5_math"><i>📐</i><span>الرياضيات</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_history" class="tile" data-book="l5_history"><i>🏛️</i><span>التاريخ</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_geography" class="tile" data-book="l5_geography"><i>🌍</i><span>الجغرافية</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_economics" class="tile" data-book="l5_economics"><i>💰</i><span>مبادئ الاقتصاد</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_philosophy" class="tile" data-book="l5_philosophy"><i>🧠</i><span>الفلسفة وعلم النفس</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+<a href="#book=l5_computer" class="tile" data-book="l5_computer"><i>💻</i><span>الحاسوب</span><div class="pgx" hidden><small></small><div class="bar"><i></i></div></div></a>
+</div></div></div></article>
 </section>
-<div class="empty" id="empty">لا توجد نتائج مطابقة.</div>
-<p class="note">الكتب المتوفرة تُقرأ مباشرة داخل الموقع، وبقية الكتب ستُضاف قريباً.</p>
+<div class="empty" id="empty">لا توجد نتائج مطابقة 🔍</div>
+<p class="note">جميع الكتب تُقرأ مباشرة داخل التطبيق.</p>
 </main>
-
 <div class="reader" id="reader" role="dialog" aria-label="قارئ الكتاب">
- <div class="rbar">
-  <button class="rbtn" id="rclose">✕ إغلاق</button>
-  <div class="title" id="rtitle"></div>
-  <button class="rbtn" id="rnext">◀ التالي</button>
-  <input id="rpage" type="number" min="1" inputmode="numeric" aria-label="رقم الصفحة"><span class="of" id="rof"></span>
-  <button class="rbtn" id="rprev">السابق ▶</button>
-  <button class="rbtn" id="rzoom">تكبير</button>
- </div>
- <div class="stage fit" id="stage"><img id="rimg" alt="صفحة الكتاب"></div>
+ <div class="rtop"><button class="ibtn" id="rclose" aria-label="إغلاق">✕</button><div class="rtitle" id="rtitle"></div><button class="ibtn" id="rzoom">تكبير</button></div>
+ <div class="stage" id="stage"><img id="rimg" alt="صفحة الكتاب"></div>
  <div class="loading" id="rload">جاري التحميل...</div>
+ <div class="rbottom"><button class="nav" id="rprev">→ السابق</button><div class="pgbox"><input id="rpage" type="number" min="1" inputmode="numeric" aria-label="رقم الصفحة"><span id="rof"></span></div><button class="nav" id="rnext">التالي ←</button></div>
 </div>
-<footer>مكتبة الكتب © 2026 &nbsp;·&nbsp; <b style="color:var(--gold);font-weight:700">شروق طارق صالح</b></footer>
-<script>
-const input=document.getElementById('search'), cards=[...document.querySelectorAll('.grade')], empty=document.getElementById('empty');
-input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();let count=0;cards.forEach(card=>{const show=card.innerText.toLowerCase().includes(q);card.style.display=show?'':'none';if(show)count++});empty.style.display=count?'none':'block'});
-function missing(e){e.preventDefault();alert('سيتم إضافة هذا الكتاب قريباً.');return false}
+<footer>مـكـتـبـة الـشـروق © 2026 &nbsp;·&nbsp; <b>شروق طارق صالح</b></footer>
 
+<script>
 const BOOKS={"islamic": {"t": "الرابع العلمي - التربية الإسلامية", "n": 130}, "arabic1": {"t": "الرابع العلمي - اللغة العربية - الجزء الأول", "n": 140}, "arabic2": {"t": "الرابع العلمي - اللغة العربية - الجزء الثاني", "n": 100}, "english": {"t": "الرابع العلمي - اللغة الإنجليزية", "n": 138}, "math": {"t": "الرابع العلمي - الرياضيات", "n": 136}, "physics": {"t": "الرابع العلمي - الفيزياء", "n": 188}, "chemistry": {"t": "الرابع العلمي - الكيمياء", "n": 148}, "biology": {"t": "الرابع العلمي - علم الأحياء", "n": 192}, "computer": {"t": "الرابع العلمي - الحاسوب", "n": 144}, "baath": {"t": "الرابع العلمي - جرائم حزب البعث", "n": 96}, "g5_islamic": {"t": "الخامس العلمي - التربية الإسلامية", "n": 156}, "g5_arabic1": {"t": "الخامس العلمي - اللغة العربية - الجزء الأول", "n": 140}, "g5_arabic2": {"t": "الخامس العلمي - اللغة العربية - الجزء الثاني", "n": 140}, "g5_english": {"t": "الخامس العلمي - اللغة الإنجليزية", "n": 176}, "g5_math": {"t": "الخامس العلمي - الرياضيات", "n": 258}, "g5_physics": {"t": "الخامس العلمي - الفيزياء", "n": 248}, "g5_chemistry": {"t": "الخامس العلمي - الكيمياء", "n": 220}, "g5_biology": {"t": "الخامس العلمي - علم الأحياء", "n": 232}, "g5_computer": {"t": "الخامس العلمي - الحاسوب", "n": 144}, "g6_islamic": {"t": "السادس العلمي - التربية الإسلامية", "n": 164}, "g6_arabic1": {"t": "السادس العلمي - اللغة العربية - الجزء الأول", "n": 164}, "g6_arabic2": {"t": "السادس العلمي - اللغة العربية - الجزء الثاني", "n": 112}, "g6_english": {"t": "السادس العلمي - اللغة الإنجليزية", "n": 143}, "g6_math": {"t": "السادس العلمي - الرياضيات", "n": 240}, "g6_physics": {"t": "السادس العلمي - الفيزياء", "n": 284}, "g6_chemistry": {"t": "السادس العلمي - الكيمياء", "n": 288}, "g6_biology": {"t": "السادس العلمي - علم الأحياء", "n": 228}, "m1_islamic": {"t": "الأول المتوسط - التربية الإسلامية", "n": 140}, "m1_ethics": {"t": "الأول المتوسط - التربية الأخلاقية", "n": 136}, "m1_arabic1": {"t": "الأول المتوسط - اللغة العربية - الجزء الأول", "n": 152}, "m1_arabic2": {"t": "الأول المتوسط - اللغة العربية - الجزء الثاني", "n": 132}, "m1_english": {"t": "الأول المتوسط - اللغة الإنجليزية", "n": 100}, "m1_french": {"t": "الأول المتوسط - اللغة الفرنسية", "n": 108}, "m1_math": {"t": "الأول المتوسط - الرياضيات", "n": 196}, "m1_physics": {"t": "الأول المتوسط - الفيزياء", "n": 88}, "m1_chemistry": {"t": "الأول المتوسط - الكيمياء", "n": 88}, "m1_biology": {"t": "الأول المتوسط - علم الأحياء", "n": 96}, "m1_social": {"t": "الأول المتوسط - الاجتماعيات", "n": 132}, "m2_islamic": {"t": "الثاني المتوسط - التربية الإسلامية", "n": 120}, "m2_ethics": {"t": "الثاني المتوسط - التربية الأخلاقية", "n": 128}, "m2_arabic1": {"t": "الثاني المتوسط - اللغة العربية - الجزء الأول", "n": 136}, "m2_arabic2": {"t": "الثاني المتوسط - اللغة العربية - الجزء الثاني", "n": 136}, "m2_english": {"t": "الثاني المتوسط - اللغة الإنجليزية", "n": 120}, "m2_french": {"t": "الثاني المتوسط - اللغة الفرنسية", "n": 108}, "m2_math": {"t": "الثاني المتوسط - الرياضيات", "n": 196}, "m2_physics": {"t": "الثاني المتوسط - الفيزياء", "n": 88}, "m2_chemistry": {"t": "الثاني المتوسط - الكيمياء", "n": 96}, "m2_biology": {"t": "الثاني المتوسط - علم الأحياء", "n": 92}, "m2_computer": {"t": "الثاني المتوسط - الحاسوب", "n": 144}, "m3_islamic": {"t": "الثالث المتوسط - التربية الإسلامية", "n": 156}, "m3_arabic1": {"t": "الثالث المتوسط - اللغة العربية - الجزء الأول", "n": 128}, "m3_arabic2": {"t": "الثالث المتوسط - اللغة العربية - الجزء الثاني", "n": 100}, "m3_english": {"t": "الثالث المتوسط - اللغة الإنجليزية", "n": 120}, "m3_math": {"t": "الثالث المتوسط - الرياضيات", "n": 176}, "m3_physics": {"t": "الثالث المتوسط - الفيزياء", "n": 176}, "m3_chemistry": {"t": "الثالث المتوسط - الكيمياء", "n": 152}, "m3_biology": {"t": "الثالث المتوسط - علم الأحياء", "n": 136}, "m3_social": {"t": "الثالث المتوسط - الاجتماعيات", "n": 160}, "l4_islamic": {"t": "الرابع الأدبي - التربية الإسلامية", "n": 130, "d": "islamic"}, "l4_arabic1": {"t": "الرابع الأدبي - اللغة العربية - الجزء الأول", "n": 140, "d": "arabic1"}, "l4_arabic2": {"t": "الرابع الأدبي - اللغة العربية - الجزء الثاني", "n": 100, "d": "arabic2"}, "l4_english": {"t": "الرابع الأدبي - اللغة الإنجليزية", "n": 138, "d": "english"}, "l4_math": {"t": "الرابع الأدبي - الرياضيات", "n": 112}, "l4_history": {"t": "الرابع الأدبي - التاريخ", "n": 180}, "l4_geography": {"t": "الرابع الأدبي - أسس الجغرافية", "n": 144}, "l4_sociology": {"t": "الرابع الأدبي - علم الاجتماع", "n": 108}, "l4_computer": {"t": "الرابع الأدبي - الحاسوب", "n": 144, "d": "computer"}, "l4_baath": {"t": "الرابع الأدبي - جرائم حزب البعث", "n": 96, "d": "baath"}, "l5_islamic": {"t": "الخامس الأدبي - التربية الإسلامية", "n": 156, "d": "g5_islamic"}, "l5_arabic1": {"t": "الخامس الأدبي - اللغة العربية - الجزء الأول", "n": 140, "d": "g5_arabic1"}, "l5_arabic2": {"t": "الخامس الأدبي - اللغة العربية - الجزء الثاني", "n": 140, "d": "g5_arabic2"}, "l5_english": {"t": "الخامس الأدبي - اللغة الإنجليزية", "n": 176, "d": "g5_english"}, "l5_math": {"t": "الخامس الأدبي - الرياضيات", "n": 128}, "l5_history": {"t": "الخامس الأدبي - التاريخ", "n": 112}, "l5_geography": {"t": "الخامس الأدبي - الجغرافية", "n": 162}, "l5_economics": {"t": "الخامس الأدبي - مبادئ الاقتصاد", "n": 80}, "l5_philosophy": {"t": "الخامس الأدبي - الفلسفة وعلم النفس", "n": 136}, "l5_computer": {"t": "الخامس الأدبي - الحاسوب", "n": 144, "d": "g5_computer"}};
 const reader=document.getElementById('reader'),img=document.getElementById('rimg'),stage=document.getElementById('stage'),
  rtitle=document.getElementById('rtitle'),rpage=document.getElementById('rpage'),rof=document.getElementById('rof'),
@@ -215,39 +239,128 @@ async function pageUrl(s,p){
   const a=dv.getUint32(4+(p-1)*4,true),b=dv.getUint32(4+p*4,true);
   return URLS[k]=URL.createObjectURL(new Blob([buf.slice(base+a,base+b)],{type:'image/webp'}));
 }
-function save(){try{localStorage.setItem('lib_'+cur,page)}catch(e){}}
+function save(){try{localStorage.setItem('lib_'+cur,page);localStorage.setItem('lib_last',cur)}catch(e){}}
 function load(){try{return parseInt(localStorage.getItem('lib_'+cur))||1}catch(e){return 1}}
 function show(p){
   const n=BOOKS[cur].n; page=Math.min(Math.max(1,p),n);
   rload.style.display='block'; img.style.opacity=.4;
-  img.onload=()=>{rload.style.display='none';img.style.opacity=1};
+  img.onload=()=>{rload.style.display='none';img.style.opacity=1;applyT()};
   {const w=page,bk=cur;pageUrl(bk,w).then(u=>{if(cur===bk&&page===w)img.src=u}).catch(()=>{rload.textContent='تعذر تحميل الصفحة'})} rpage.value=page; rof.textContent='من '+n;
   rprev.disabled=page<=1; rnext.disabled=page>=n;
-  stage.scrollTo(0,0); save();
+  resetZoom(); save();
   [page+1,page+2,page-1].forEach(q=>{if(q>=1&&q<=n){pageUrl(cur,q).catch(()=>{})}});
-  history.replaceState(null,'','#book='+cur+'&p='+page);
+  history.replaceState(history.state,'','#book='+cur+'&p='+page);
 }
 function openBook(s,p){
   if(!BOOKS[s])return; cur=s; rtitle.textContent=BOOKS[s].t;
-  reader.classList.add('open'); document.body.style.overflow='hidden';
-  stage.classList.add('fit'); rzoom.textContent='تكبير';
+  reader.classList.add('open'); document.body.style.overflow='hidden'; if(!(history.state&&history.state.r))history.pushState({r:1},'');
+  resetZoom();
   show(p||load());
 }
-function closeBook(){reader.classList.remove('open');document.body.style.overflow='';history.replaceState(null,'','#');cur=null}
+function closeUI(){if(!reader.classList.contains('open'))return;reader.classList.remove('open');document.body.style.overflow='';cur=null;if(window.refreshHome)refreshHome()}
+function closeBook(){if(history.state&&history.state.r){history.back()}else{closeUI();history.replaceState(null,'','#')}}
+window.addEventListener('popstate',()=>closeUI());
 document.querySelectorAll('[data-book]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openBook(a.dataset.book)}));
 document.getElementById('rclose').onclick=closeBook;
 rnext.onclick=()=>show(page+1); rprev.onclick=()=>show(page-1);
 rpage.addEventListener('change',()=>show(parseInt(rpage.value)||1));
-rzoom.onclick=()=>{const f=stage.classList.toggle('fit');rzoom.textContent=f?'تكبير':'تصغير'};
+rzoom.onclick=()=>{if(S>1.02)resetZoom();else{const r=stage.getBoundingClientRect();zoomAt(r.width/2,r.height/2,r.width/2,r.height/2,2.5)}};
 document.addEventListener('keydown',e=>{
   if(!reader.classList.contains('open')||e.target===rpage)return;
   if(e.key==='ArrowLeft')show(page+1); else if(e.key==='ArrowRight')show(page-1); else if(e.key==='Escape')closeBook();
 });
-let sx=null;
-stage.addEventListener('touchstart',e=>{sx=stage.classList.contains('fit')&&e.touches.length===1?e.touches[0].clientX:null},{passive:true});
-stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>70){dx<0?show(page+1):show(page-1)}sx=null});
+let S=1,TX=0,TY=0;const MAXS=5;
+function clampT(){
+  const W=stage.clientWidth,H=stage.clientHeight,w=img.offsetWidth,h=img.offsetHeight,ox=img.offsetLeft,oy=img.offsetTop,sw=w*S,sh=h*S;
+  TX=sw<=W?(W-sw)/2-ox:Math.min(-ox,Math.max(W-sw-ox,TX));
+  TY=sh<=H?(H-sh)/2-oy:Math.min(-oy,Math.max(H-sh-oy,TY));
+}
+function applyT(){clampT();img.style.transform='translate('+TX+'px,'+TY+'px) scale('+S+')';rzoom.textContent=S>1.02?'تصغير':'تكبير'}
+function resetZoom(){S=1;TX=0;TY=0;applyT()}
+function zoomAt(px0,py0,px1,py1,ns){
+  const ox=img.offsetLeft,oy=img.offsetTop,lx=(px0-ox-TX)/S,ly=(py0-oy-TY)/S;
+  S=Math.min(MAXS,Math.max(1,ns));TX=px1-ox-S*lx;TY=py1-oy-S*ly;applyT();
+}
+const ptrs=new Map();let g=null,lastTap=0,lastX=0,lastY=0;
+const sp=e=>{const r=stage.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+const two=()=>{const [a,b]=[...ptrs.values()];return{d:Math.hypot(a.x-b.x,a.y-b.y)||1,x:(a.x+b.x)/2,y:(a.y+b.y)/2}};
+stage.addEventListener('pointerdown',e=>{
+  try{stage.setPointerCapture(e.pointerId)}catch(_){}
+  ptrs.set(e.pointerId,sp(e));
+  if(ptrs.size===1){const p=sp(e);g={sx:e.clientX,sy:e.clientY,t:Date.now(),px:p.x,py:p.y,tx:TX,ty:TY,multi:false,moved:false}}
+  else if(ptrs.size===2&&g){const t=two();g.multi=true;g.moved=true;g.d0=t.d;g.s0=S;g.pm={x:t.x,y:t.y}}
+});
+stage.addEventListener('pointermove',e=>{
+  if(!g||!ptrs.has(e.pointerId))return;
+  const p=sp(e);ptrs.set(e.pointerId,p);
+  if(ptrs.size>=2){const t=two();zoomAt(g.pm.x,g.pm.y,t.x,t.y,g.s0*t.d/g.d0);g.pm={x:t.x,y:t.y}}
+  else if(ptrs.size===1){
+    if(Math.abs(e.clientX-g.sx)>8||Math.abs(e.clientY-g.sy)>8)g.moved=true;
+    if(S>1.02){TX=g.tx+(p.x-g.px);TY=g.ty+(p.y-g.py);applyT()}
+  }
+});
+function endPtr(e){
+  if(!ptrs.has(e.pointerId))return;
+  ptrs.delete(e.pointerId);
+  if(ptrs.size>0){const r=[...ptrs.values()][0];if(g){g.px=r.x;g.py=r.y;g.tx=TX;g.ty=TY}return}
+  if(!g)return;
+  const dx=e.clientX-g.sx,dy=e.clientY-g.sy,dt=Date.now()-g.t;
+  if(!g.multi){
+    if(S<=1.02&&Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5&&dt<900){dx>0?show(page+1):show(page-1)}
+    else if(!g.moved&&dt<300){
+      const now=Date.now(),p=sp(e);
+      if(now-lastTap<320&&Math.hypot(p.x-lastX,p.y-lastY)<40){S>1.02?resetZoom():zoomAt(p.x,p.y,p.x,p.y,2.5);lastTap=0}
+      else{lastTap=now;lastX=p.x;lastY=p.y}
+    }
+  }
+  g=null;
+}
+stage.addEventListener('pointerup',endPtr);stage.addEventListener('pointercancel',endPtr);
+stage.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const p=sp(e);zoomAt(p.x,p.y,p.x,p.y,S*(e.deltaY<0?1.15:1/1.15))},{passive:false});
+window.addEventListener('resize',()=>{if(reader.classList.contains('open'))applyT()});
 function fromHash(){const m=location.hash.match(/book=(\w+)(?:&p=(\d+))?/);if(m&&BOOKS[m[1]])openBook(m[1],m[2]?parseInt(m[2]):0)}
 fromHash();
+
+(function(){
+const grades=[...document.querySelectorAll('.grade')],input=document.getElementById('search'),sbox=document.getElementById('sbox'),empty=document.getElementById('empty');
+let stg='all';
+const nz=s=>(s||'').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
+grades.forEach(g=>g.querySelectorAll('.tile').forEach(t=>{t.dataset.s=nz(t.querySelector('span').textContent+' '+g.dataset.name)}));
+function apply(){
+  const toks=nz(input.value).split(/\s+/).filter(Boolean);let shown=0;
+  grades.forEach(g=>{
+    let vis=0;
+    g.querySelectorAll('.tile').forEach(t=>{const ok=toks.every(k=>t.dataset.s.includes(k));t.hidden=!ok;if(ok)vis++});
+    const show=(stg==='all'||g.dataset.stage===stg)&&vis>0;g.hidden=!show;if(show)shown++;
+    const open=toks.length?true:g.dataset.u==='1';g.classList.toggle('open',open);g.querySelector('.g-head').setAttribute('aria-expanded',open);
+  });
+  empty.style.display=shown?'none':'block';sbox.classList.toggle('has',!!input.value);
+}
+grades.forEach(g=>g.querySelector('.g-head').addEventListener('click',()=>{const o=!g.classList.contains('open');g.classList.toggle('open',o);g.dataset.u=o?'1':'';g.querySelector('.g-head').setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');stg=c.dataset.st;apply()}));
+input.addEventListener('input',apply);
+document.getElementById('sclear').addEventListener('click',()=>{input.value='';apply();input.focus()});
+const uniq={};Object.keys(BOOKS).forEach(k=>{uniq[BOOKS[k].d||k]=BOOKS[k].n});
+document.getElementById('stBooks').textContent=Object.keys(BOOKS).length;
+document.getElementById('stGrades').textContent=grades.length;
+document.getElementById('stPages').textContent=Object.values(uniq).reduce((a,b)=>a+b,0).toLocaleString('en');
+const ls=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+window.refreshHome=function(){
+  const last=ls('lib_last'),c=document.getElementById('cont');
+  if(last&&BOOKS[last]){
+    const b=BOOKS[last],p=Math.min(parseInt(ls('lib_'+last))||1,b.n);
+    c.hidden=false;document.getElementById('contA').dataset.book=last;
+    document.getElementById('contT').textContent=b.t+' · صفحة '+p+' من '+b.n;
+    document.getElementById('contB').style.width=Math.max(3,Math.round(p/b.n*100))+'%';
+    const tile=document.querySelector('.tile[data-book="'+last+'"]');document.getElementById('contI').textContent=tile?tile.querySelector('i').textContent:'📘';
+  }else c.hidden=true;
+  document.querySelectorAll('.tile').forEach(t=>{
+    const k=t.dataset.book,b=BOOKS[k],p=parseInt(ls('lib_'+k))||0,x=t.querySelector('.pgx');
+    if(b&&p>1){x.hidden=false;x.querySelector('small').textContent='ص '+p+' من '+b.n;x.querySelector('i').style.width=Math.round(Math.min(p,b.n)/b.n*100)+'%'}else x.hidden=true;
+  });
+};
+apply();refreshHome();
+})();
 </script>
 </body>
 </html>
